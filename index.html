@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bookora — Find Your Next Great Read</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+<header class="site-header">
+  <div class="container header-box">
+    <a class="logo" href="#">
+      <span class="logo-mark"><i class="fa-solid fa-book-open"></i></span>
+      Bookora<span class="logo-dot">.</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">Categories⌄</a>
+      <a href="#">Bestsellers</a>
+      <a href="#">New Arrivals</a>
+      <a href="#">Deals</a>
+      <a href="#">About Us</a>
+    </nav>
+
+    <div class="header-right">
+      <label class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search books, authors...">
+      </label>
+      <span class="header-icon"><i class="fa-regular fa-user"></i></span>
+      <span class="header-icon">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <b class="cart-count">1</b>
+      </span>
+    </div>
+  </div>
+</header>
+
+<!-- =========================================================
+     HERO
+    ONLY the image source below.
+     ========================================================= -->
+<section class="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-copy">
+      <div class="eyebrow">DISCOVER • READ • GROW</div>
+      <h1>Find Your Next<br><span>Great Read</span></h1>
+      <p class="hero-description">
+        Explore thousands of books across all genres, from bestsellers to hidden gems.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn btn-primary">Explore Books →</button>
+        <button class="btn btn-outline">View Categories</button>
+      </div>
+
+      <div class="hero-social">
+        <div class="avatar-stack">
+          <div class="avatar">A</div>
+          <div class="avatar">B</div>
+          <div class="avatar">C</div>
+        </div>
+        <div class="social-copy">
+          Join 50,000+ happy readers<br>
+          <span class="stars">★★★★★</span> 4.8 (25k reviews)
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image-slot">
+      <div class="hero-glow"></div>
+      
+
+      <!-- HERO IMAGE SLOT — replace src with your actual hero artwork -->
+      <div class="hero-placeholder"><img src="asset/Hero section background image.png" alt=""></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================================================
+     FEATURES
+     ========================================================= -->
+<section class="features">
+  <div class="container feature-box">
+    <div class="feature">
+      <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+      <div><h4>Free Shipping</h4><p>On orders over $30</p></div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon"><i class="fa-solid fa-box-open"></i></div>
+      <div><h4>Easy Returns</h4><p>30 day return policy</p></div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+      <div><h4>Secure Checkout</h4><p>100% secure payment</p></div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon1"><i class="fa-solid fa-headphones"></i></div>
+      <div><h4>24/7 Support</h4><p>We're here to help</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CATEGORIES
+     ========================================================= -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Browse <span>Categories</span></h2>
+      <button class="view-all">View All Categories</button>
+    </div>
+
+    <div class="category-grid">
+      <div class="category"><div class="category-icon"><i class="fa-solid fa-book"></i></div><h4>Fiction</h4><p>120+ Books</p></div>
+      <div class="category"><div class="category-icon"><i class="fa-solid fa-brain"></i></div><h4>Self-Help</h4><p>550+ Books</p></div>
+      <div class="category"><div class="category-icon"><i class="fa-solid fa-briefcase"></i></div><h4>Business</h4><p>600+ Books</p></div>
+      <div class="category"><div class="category-icon"><i class="fa-solid fa-flask"></i></div><h4>Science</h4><p>550+ Books</p></div>
+      <div class="category"><div class="category-icon"><i class="fa-solid fa-user"></i></div><h4>Biography</h4><p>450+ Books</p></div>
+      <div class="category"><div class="category-icon"><i class="fa-solid fa-heart"></i></div><h4>Romance</h4><p>700+ Books</p></div>
+      <div class="category"><div class="category-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div><h4>Fantasy</h4><p>600+ Books</p></div>
+      <div class="category"><div class="category-icon"><i class="fa-solid fa-border-all"></i></div><h4>View All</h4><p>Categories</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     TOP PICKS
+     ========================================================= -->
+<section class="section" style="padding-top:29px">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Top Picks <span>For You</span></h2>
+      <div class="slider-controls">
+        <button class="slider-btn" onclick="scrollRow('topRow',-1)"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn" onclick="scrollRow('topRow',1)"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <div class="book-row" id="topRow">
+      <!-- IMAGE SLOT 01 -->
+      <article class="book-card">
+        <div class="cover">
+          <span class="book-tag">Bestseller</span>
+          <div class="cover-slot"><img src="asset/1.png" alt="Atomic Habits"></div>
+          
+          
+        </div>
+        <h3 class="book-title">Atomic Habits</h3>
+        <p class="author">James Clear</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+        <div class="price"><strong class="current">$14.99</strong><span class="old">$29.99</span></div>
+      </article>
+
+      <!-- IMAGE SLOT 02 -->
+      <article class="book-card">
+        <div class="cover">
+          <div class="cover-slot"><img src="asset/2.png" alt="Atomic Habits"></div>
+        </div>
+        <h3 class="book-title">Feluda Somogro</h3>
+        <p class="author">Satyajit Ray</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.7</span></div>
+        <div class="price"><strong class="current">$11.99</strong><span class="old">$19.99</span></div>
+      </article>
+
+      <!-- IMAGE SLOT 03 -->
+      <article class="book-card">
+        <div class="cover">
+          <span class="book-tag">Bestseller</span>
+          <div class="cover-slot"><img src="asset/3.png" alt="Atomic Habits"></div>
+        </div>
+        <h3 class="book-title">The Psychology of Money</h3>
+        <p class="author">Morgan Housel</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+        <div class="price"><strong class="current">$13.99</strong><span class="old">$18.99</span></div>
+      </article>
+
+      <!-- IMAGE SLOT 04 -->
+      <article class="book-card">
+        <div class="cover">
+          <div class="cover-slot"><img src="asset/4.png" alt="Atomic Habits"></div>
+        </div>
+        <h3 class="book-title">ShonkoniI Karagar</h3>
+        <p class="author">Humayun Ahmed</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+        <div class="price"><strong class="current">$15.99</strong><span class="old">$20.99</span></div>
+      </article>
+
+      <!-- IMAGE SLOT 05 -->
+      <article class="book-card">
+        <div class="cover">
+          <span class="book-tag">Bestseller</span>
+          <div class="cover-slot"><img src="asset/5.png" alt="Atomic Habits"></div>
+        </div>
+        <h3 class="book-title">Rich Dad Poor Dad</h3>
+        <p class="author">Robert Kiyosaki</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+        <div class="price"><strong class="current">$16.99</strong><span class="old">$25.00</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     PROMOTIONAL BANNERS
+     ========================================================= -->
+<section class="container promos">
+  <div class="promo dark">
+    <div>
+      <h3>Deal of the Day</h3>
+      <div class="big">Get <strong>25% Off</strong></div>
+      <p>On selected bestsellers</p>
+      <button class="promo-btn">Shop Now</button>
+    </div>
+    <div class="promo-art">
+      <div class="promo-placeholder"><img src="asset/clock.png" alt="Atomic Habits"></div>
+      <!-- Replace with promo image -->
+    </div>
+  </div>
+
+  <div class="promo light">
+    <div>
+      <h3>Build Your Collection</h3>
+      <div class="big">Buy 3 Books<br><strong>Get 1 Free</strong></div>
+      <button class="promo-btn">Explore Collections</button>
+    </div>
+    <div class="promo-art">
+      <div class="promo-placeholder"><img src="asset/book.png" alt="Atomic Habits"></div>
+      <!-- Replace with promo image -->
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     QUOTE
+     ========================================================= -->
+<section class="container quote">
+  <div class="quote-mark"><strong>,,</strong></div>
+  <blockquote>
+    "The more that you read, the more things you will know. The more that you learn, the more places you'll go."
+  </blockquote>
+  <div class="quote-line"></div>
+  <cite>— DR. SEUSS</cite>
+</section>
+
+<!-- =========================================================
+     BESTSELLING
+     ========================================================= -->
+<section class="section" style="padding-top:28px">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Bestselling <span>Books</span></h2>
+      <div class="slider-controls">
+        <button class="slider-btn" onclick="scrollRow('bestRow',-1)"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn" onclick="scrollRow('bestRow',1)"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <div class="book-row" id="bestRow">
+      <!-- IMAGE SLOT 06 -->
+      <article class="book-card">
+        <div class="cover"><div class="cover-slot"><img src="asset/himu-somoggro.png" alt="Himu Samagra"></div></div>
+        <h3 class="book-title">Himu Samagra</h3>
+        <p class="author">Humayun Ahmed</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+        <div class="price"><strong class="current">$14.99</strong><span class="old">$30.00</span></div>
+      </article>
+
+      <!-- IMAGE SLOT 07 -->
+      <article class="book-card">
+        <div class="cover"><div class="cover-slot"><img src="asset/shesher-kobita.png" alt="Atomic Habits"></div></div>
+        <h3 class="book-title">Shesher Kobita</h3>
+        <p class="author">Rabindranath Tagore</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.7</span></div>
+        <div class="price"><strong class="current">$11.99</strong><span class="old">$20.00</span></div>
+      </article>
+
+      <!-- IMAGE SLOT 08 -->
+      <article class="book-card">
+        <div class="cover">
+          <span class="book-tag">Bestseller</span>
+          <div class="cover-slot"><img src="asset/the-midnight-library.png" alt="Atomic Habits"></div>
+        </div>
+        <h3 class="book-title">The Midnight Library</h3>
+        <p class="author">Matt Haig</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.6</span></div>
+        <div class="price"><strong class="current">$13.99</strong><span class="old">$22.00</span></div>
+      </article>
+
+      <!-- IMAGE SLOT 09 -->
+      <article class="book-card">
+        <div class="cover"><div class="cover-slot"><img src="asset/pother-pachali.png" alt="Atomic Habits"></div></div>
+        <h3 class="book-title">Pather Panchali</h3>
+        <p class="author">Bibhutibhushan Bandyopadhyay</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+        <div class="price"><strong class="current">$15.99</strong><span class="old">$20.99</span></div>
+      </article>
+
+      <!-- IMAGE SLOT 10 -->
+      <article class="book-card">
+        <div class="cover"><div class="cover-slot"><img src="asset/atomic-habit.png" alt="Atomic Habits"></div></div>
+        <h3 class="book-title">Atomic Habits</h3>
+        <p class="author">James Clear</p>
+        <div class="rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+        <div class="price"><strong class="current">$16.99</strong><span class="old">$29.99</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     NEWSLETTER
+     ========================================================= -->
+<section class="container newsletter">
+  <div class="newsletter-copy">Subscribe our newsletter<br>for newest books updates</div>
+  <form class="newsletter-form">
+    <input type="email" placeholder="Type your email here">
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+
+    <div class="footer-col">
+      <div class="logo footer-logo">
+        <span class="logo-mark"><i class="fa-solid fa-book-open"></i></span>
+        <span style="color:#171922">Bookora<span class="logo-dot">.</span></span>
+      </div>
+      <p>Get in Touch<br>Sylhet Polytechnic Institute<br>Technical Road<br>Bangladesh</p>
+      <div class="footer-socials">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-pinterest-p"></i>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>About</h4>
+      <ul><li>About Us</li><li>Contact Us</li><li>FAQs</li><li>Affiliates</li></ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul><li>Products</li><li>Offers</li><li>Warranty</li><li>Reviews</li></ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul><li>FAQs</li><li>Store Locator</li><li>Offers</li></ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Policies</h4>
+      <ul><li>Shipping & Delivery</li><li>Return Policy</li><li>Payment Methods</li><li>Terms & Conditions</li><li>Privacy Policy</li></ul>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+function scrollRow(id,direction){
+  const row=document.getElementById(id);
+  row.scrollBy({left:direction*260,behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
