@@ -38,7 +38,7 @@
         <i class="fa-solid fa-magnifying-glass"></i>
         <input type="text" placeholder="Search books, authors...">
       </label>
-      <span class="header-icon"><i class="fa-regular fa-user"></i></span>
+      <a class="header-icon" href="auth.html"><i class="fa-regular fa-user"></i></a>
       <span class="header-icon">
         <i class="fa-solid fa-bag-shopping"></i>
         <b class="cart-count">1</b>
@@ -380,6 +380,15 @@ function scrollRow(id,direction){
   const row=document.getElementById(id);
   row.scrollBy({left:direction*260,behavior:'smooth'});
 }
+
+// Make book cards navigate to auth page for checkout (demo integration)
+document.querySelectorAll('.book-card').forEach(card=>{
+  card.style.cursor='pointer';
+  card.addEventListener('click',e=>{
+    if(e.target.closest('a') || e.target.tagName==='BUTTON') return;
+    window.location.href='auth.html';
+  });
+});
 </script>
 
 </body>
