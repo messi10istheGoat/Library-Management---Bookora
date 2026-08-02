@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Bookora — Account</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+.auth-page{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(23,25,34,0.03),rgba(23,25,34,0.02));padding:48px 16px}
+.auth-card{width:100%;max-width:920px;background:#ffffff;border-radius:12px;box-shadow:0 12px 30px rgba(23,25,34,0.08);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.auth-art{background:linear-gradient(135deg,#f6f8fb,#eef6ff);padding:32px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.auth-art img{max-width:220px}
+.auth-body{padding:36px}
+.auth-tabs{display:flex;gap:12px;margin-bottom:18px}
+.auth-tabs button{flex:1;padding:10px;border-radius:8px;border:1px solid #eee;background:transparent;font-weight:600}
+.auth-tabs button.active{background:#171922;color:#fff;border-color:transparent}
+.form-row{margin-bottom:12px}
+.form-row input{width:100%;padding:12px;border-radius:8px;border:1px solid #e6e9ee}
+.auth-actions{display:flex;gap:12px;align-items:center}
+.auth-actions .btn{padding:10px 16px;border-radius:8px; font-size:16px}
+.small{font-size:13px;color:#6b7280}
+@media(max-width:800px){.auth-card{grid-template-columns:1fr;padding:16px;gap:12px}.auth-art{display:none}}
+</style>
+</head>
+<body>
+
+<div class="interactive-bg" aria-hidden="true"></div>
+
+<section class="auth-page">
+  <div class="auth-card">
+    <div class="auth-art">
+      <div style="text-align:center">
+        <img src="asset/book.png" alt="Books" />
+        <h3 style="margin-top:18px">Welcome to Bookora</h3>
+        <p class="small">Save your favorites, track orders, and checkout faster.</p>
+      </div>
+    </div>
+
+    <div class="auth-body">
+      <div class="auth-tabs">
+        <button id="tab-signin" class="active">Sign In</button>
+        <button id="tab-signup">Create Account</button>
+      </div>
+
+      <div id="signin-form">
+        <form onsubmit="handleSignIn(event)">
+          <div class="form-row"><input type="email" id="signin-email" placeholder="Email address" required></div>
+          <div class="form-row"><input type="password" id="signin-password" placeholder="Password" required></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+            <label class="small"><input type="checkbox" id="remember"> Remember me</label>
+            <a href="#" class="small">Forgot password?</a>
+          </div>
+          <div class="auth-actions">
+            <button class="btn btn-primary btn-full" type="submit">Sign In</button>
+          </div>
+          <div style="margin-top:10px">
+            <a href="index.html" class="btn btn-outline">Back</a>
+          </div>
+        </form>
+      </div>
+
+      <div id="signup-form" style="display:none">
+        <form onsubmit="handleSignUp(event)">
+          <div class="form-row"><input type="text" id="signup-name" placeholder="Full name" required></div>
+          <div class="form-row"><input type="email" id="signup-email" placeholder="Email address" required></div>
+          <div class="form-row"><input type="password" id="signup-password" placeholder="Create password" required></div>
+          <div class="form-row"><input type="password" id="signup-password2" placeholder="Confirm password" required></div>
+          <div class="auth-actions">
+            <button class="btn btn-primary btn-full" type="submit">Create Account</button>
+          </div>
+          <div style="margin-top:10px">
+            <a href="index.html" class="btn btn-outline">Back</a>
+          </div>
+        </form>
+      </div>
+
+      <p class="small" style="margin-top:18px">By continuing, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+const tabSignIn=document.getElementById('tab-signin');
+const tabSignUp=document.getElementById('tab-signup');
+const signInForm=document.getElementById('signin-form');
+const signUpForm=document.getElementById('signup-form');
+
+tabSignIn.addEventListener('click',()=>{tabSignIn.classList.add('active');tabSignUp.classList.remove('active');signInForm.style.display='block';signUpForm.style.display='none'});
+tabSignUp.addEventListener('click',()=>{tabSignUp.classList.add('active');tabSignIn.classList.remove('active');signUpForm.style.display='block';signInForm.style.display='none'});
+
+</script>
+
+<script>
+function handleSignIn(e){e.preventDefault();alert('Signed in (demo). You will be redirected to checkout.');window.location='index.html'}
+function handleSignUp(e){e.preventDefault();const p1=document.getElementById('signup-password').value;const p2=document.getElementById('signup-password2').value;if(p1!==p2){alert('Passwords do not match');return}alert('Account created (demo). Redirecting to homepage.');window.location='index.html'}
+
+// Interactive gradient: update CSS vars from pointer and animate hue
+;(function(){
+  const bg=document.querySelector('.interactive-bg');
+  let hue=220;
+  function setPos(x,y){
+    const mx = (x / window.innerWidth) * 100;
+    const my = (y / window.innerHeight) * 100;
+    bg.style.setProperty('--mx', mx + '%');
+    bg.style.setProperty('--my', my + '%');
+  }
+
+  window.addEventListener('mousemove', e => setPos(e.clientX, e.clientY));
+  window.addEventListener('touchmove', e => { if(e.touches && e.touches[0]) setPos(e.touches[0].clientX, e.touches[0].clientY); }, {passive:true});
+
+  function animate(){
+    hue = (hue + 0.2) % 360;
+    bg.style.setProperty('--h', Math.round(hue));
+    requestAnimationFrame(animate);
+  }
+  requestAnimationFrame(animate);
+})();
+</script>
+
+</body>
+</html>
