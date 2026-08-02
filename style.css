@@ -688,3 +688,7 @@ img.replace-me{
   .quote blockquote{font-size:18px}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
+
+/* Auth page: make primary action full-width to match inputs */
+.auth-body .btn-full{width:100%;display:block;padding:12px 14px;border-radius:8px}
+.auth-body .btn-outline{display:inline-block}
